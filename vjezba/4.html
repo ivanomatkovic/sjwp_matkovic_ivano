@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>Bosna i Hercegovina</title>
+
+    <style>
+        .zastava {
+            width: 400px;
+            height: 200px;
+            background-color: #002f9b;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .trokut {
+            width: 200px;
+            height: 200px;
+            background-color: #ffcc00;
+            position: absolute;
+            top: 0px;
+            left: 100px;
+
+            clip-path: polygon(
+                0% 0%,
+                100% 0%,
+                100% 100%
+            );
+        }
+
+        .zvijezda {
+            width: 28px;
+            height: 28px;
+            background-color: white;
+
+            position: absolute;
+
+            clip-path: polygon(
+                50% 0%,
+                61% 35%,
+                98% 35%,
+                68% 57%,
+                79% 91%,
+                50% 70%,
+                21% 91%,
+                32% 57%,
+                2% 35%,
+                39% 35%
+            );
+
+            transform: rotate(-20deg);
+            z-index: 2;
+        }
+
+        .z1 {
+            top: -10px;
+            left: 100px;
+        }
+
+        .z2 {
+            top: 10px;
+            left: 120px;
+        }
+
+        .z3 {
+            top: 30px;
+            left: 140px;
+        }
+
+        .z4 {
+            top: 50px;
+            left: 160px;
+        }
+
+        .z5 {
+            top: 70px;
+            left: 180px;
+        }
+
+        .z6 {
+            top: 90px;
+            left: 200px;
+        }
+
+        .z7 {
+            top: 110px;
+            left: 220px;
+        }
+
+        .z8 {
+            top: 130px;
+            left: 240px;
+        }
+
+        .z9 {
+            top: 150px;
+            left: 260px;
+        }
+
+        .z10 {
+            top: 170px;
+            left: 280px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="zastava">
+
+        <div class="trokut"></div>
+
+        <div class="zvijezda z1"></div>
+        <div class="zvijezda z2"></div>
+        <div class="zvijezda z3"></div>
+        <div class="zvijezda z4"></div>
+        <div class="zvijezda z5"></div>
+        <div class="zvijezda z6"></div>
+        <div class="zvijezda z7"></div>
+        <div class="zvijezda z8"></div>
+        <div class="zvijezda z9"></div>
+        <div class="zvijezda z10"></div>
+
+    </div>
+
+</body>
+</html>

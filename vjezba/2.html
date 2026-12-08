@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bahami</title>
+
+    <style>
+        .zastava {
+            width: 400px;
+            height: 200px;
+            background-color: #00abc9;
+            position: relative;
+        }
+
+        .zuta {
+            width: 400px;
+            height: 67px;
+            background-color: #ffdf00;
+            position: absolute;
+            top: 67px;
+            left: 0px;
+            z-index: 1;
+        }
+
+        .trokut {
+            width: 0px;
+            height: 0px;
+            position: absolute;
+            top: 0px;
+            left: 0px;
+
+            border-top: 100px solid transparent;
+            border-bottom: 100px solid transparent;
+            border-left: 150px solid black;
+
+            z-index: 2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="zastava">
+
+        <div class="zuta"></div>
+
+        <div class="trokut"></div>
+
+    </div>
+
+</body>
+</html>

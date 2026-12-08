@@ -1,102 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="hr">
-<head>
-    <meta charset="UTF-8">
-    <title>Pijetao</title>
+  <head>
+    <meta charset="UTF-8" />
+    <title>document</title>
 
     <style>
+      .okvir {
+        width: 400px;
+        height: 300px;
+        background-color: #282828;
+        position: relative;
+      }
 
-        .okvir {
-            width: 400px;
-            height: 300px;
-            background-color: #282828;
-            position: relative;
-        }
+      .glava {
+        width: 140px;
+        height: 135px;
+        background-color: #ffffff;
+        border-radius: 20px;
+        position: absolute;
+        top: 85px;
+        left: 135px;
+        z-index: 2;
+      }
 
-        .glava {
-            width: 140px;
-            height: 135px;
-            background-color: #FFFFFF;
-            border-radius: 20px;
-            position: absolute;
-            top: 85px;
-            left: 135px;
-            z-index: 2;
-        }
+      .kljun {
+        width: 0px;
+        height: 0px;
+        border-top: 35px solid transparent;
+        border-bottom: 35px solid transparent;
+        border-left: 40px solid #f2a73b;
+        position: absolute;
+        top: 115px;
+        left: 270px;
+        z-index: 1;
+      }
 
-        .kljun {
-            width: 0px;
-            height: 0px;
-            border-top: 35px solid transparent;
-            border-bottom: 35px solid transparent;
-            border-left: 40px solid #F2A73B;
-            position: absolute;
-            top: 115px;
-            left: 270px;
-            z-index: 1;
-        }
+      .oko {
+        width: 14px;
+        height: 30px;
+        background-color: #282828;
+        border-radius: 50%;
+        position: absolute;
+        top: 113px;
+        left: 242px;
+        z-index: 3;
+      }
 
-        .oko {
-            width: 14px;
-            height: 30px;
-            background-color: #282828;
-            border-radius: 50%;
-            position: absolute;
-            top: 113px;
-            left: 242px;
-            z-index: 3;
-        }
+      .krijesta1 {
+        width: 18px;
+        height: 18px;
+        background-color: #ea3323;
+        border-radius: 50%;
+        position: absolute;
+        top: 75px;
+        left: 165px;
+      }
 
-        .krijesta1 {
-            width: 18px;
-            height: 18px;
-            background-color: #EA3323;
-            border-radius: 50%;
-            position: absolute;
-            top: 75px;
-            left: 165px;
-        }
+      .krijesta2 {
+        width: 23px;
+        height: 23px;
+        background-color: #ea3323;
+        border-radius: 50%;
+        position: absolute;
+        top: 70px;
+        left: 190px;
+      }
 
-        .krijesta2 {
-            width: 23px;
-            height: 23px;
-            background-color: #EA3323;
-            border-radius: 50%;
-            position: absolute;
-            top: 70px;
-            left: 190px;
-        }
-
-        .krijesta3 {
-            width: 30px;
-            height: 30px;
-            background-color: #EA3323;
-            border-radius: 50%;
-            position: absolute;
-            top: 65px;
-            left: 220px;
-        }
-
+      .krijesta3 {
+        width: 30px;
+        height: 30px;
+        background-color: #ea3323;
+        border-radius: 50%;
+        position: absolute;
+        top: 65px;
+        left: 220px;
+      }
     </style>
-</head>
+  </head>
 
-<body>
-
+  <body>
     <div class="okvir">
+      <div class="krijesta1"></div>
 
-        <div class="krijesta1"></div>
+      <div class="krijesta2"></div>
 
-        <div class="krijesta2"></div>
+      <div class="krijesta3"></div>
 
-        <div class="krijesta3"></div>
+      <div class="kljun"></div>
 
-        <div class="kljun"></div>
+      <div class="glava"></div>
 
-        <div class="glava"></div>
-
-        <div class="oko"></div>
-
+      <div class="oko"></div>
     </div>
-
-</body>
+  </body>
 </html>

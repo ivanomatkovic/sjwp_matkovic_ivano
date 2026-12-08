@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>
+      .plavo {
+        width: 400px;
+        height: 200px;
+        background-color: #00abc9;
+        position: relative;
+      }
+      .zuta {
+        width: 400px;
+        height: 67px;
+        background-color: #ffdf00;
+        position: absolute;
+        top: 67px;
+        left: 0px;
+        z-index: 1;
+      }
+      .trokut {
+        width: 0;
+        height: 0;
+        position: absolute;
+        border-left: 100px solid black;
+        border-top: 100px solid transparent;
+        border-bottom: 100px solid transparent;
+        z-index: 2;
+      }
+    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="plavo">
+      <div class="zuta"></div>
+      <div class="trokut"></div>
+    </div>
+  </body>
+</html>

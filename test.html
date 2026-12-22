@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="author" content="Ivano Matkovic" />
+    <meta name="description" content="Moja osobna web stranica" />
+
+    <title>Ivano | Moja web stranica</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #f1f5f9;
+        line-height: 1.7;
+      }
+
+      header {
+        background: #111827;
+        padding: 25px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #334155;
+      }
+
+      header h2 {
+        color: #38bdf8;
+        font-size: 26px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        transition: 0.3s;
+      }
+
+      nav a:hover {
+        color: #38bdf8;
+      }
+
+      .hero {
+        text-align: center;
+        padding: 90px 20px;
+        background: linear-gradient(135deg, #1e293b, #0f172a);
+      }
+
+      .hero h1 {
+        font-size: 48px;
+        margin-bottom: 15px;
+      }
+
+      .hero h1 span {
+        color: #38bdf8;
+      }
+
+      .hero p {
+        color: #94a3b8;
+        font-size: 18px;
+      }
+
+      .container {
+        width: 85%;
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      .section-title {
+        font-size: 30px;
+        margin-bottom: 30px;
+        color: #38bdf8;
+        border-left: 5px solid #38bdf8;
+        padding-left: 15px;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        background: #1e293b;
+        padding: 25px;
+        border-radius: 12px;
+        border: 1px solid #334155;
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-6px);
+        border-color: #38bdf8;
+      }
+
+      .card h3 {
+        color: #38bdf8;
+        margin-bottom: 10px;
+      }
+
+      .card a {
+        display: inline-block;
+        margin-top: 15px;
+        background: #0284c7;
+        color: white;
+        text-decoration: none;
+        padding: 9px 18px;
+        border-radius: 6px;
+      }
+
+      .card a:hover {
+        background: #0369a1;
+      }
+
+      .content-box {
+        background: #1e293b;
+        padding: 25px;
+        border-radius: 12px;
+        margin-bottom: 25px;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 12px;
+        margin-top: 15px;
+      }
+
+      iframe {
+        max-width: 100%;
+        border: none;
+        border-radius: 12px;
+        margin-top: 15px;
+      }
+
+      .media {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+      }
+
+      ul,
+      ol {
+        padding-left: 25px;
+      }
+
+      blockquote {
+        border-left: 4px solid #38bdf8;
+        padding-left: 20px;
+        color: #cbd5e1;
+        font-style: italic;
+      }
+
+      mark {
+        background: #38bdf8;
+        color: #0f172a;
+        padding: 3px 6px;
+        border-radius: 4px;
+      }
+
+      code {
+        background: #334155;
+        color: #38bdf8;
+        padding: 4px 8px;
+        border-radius: 5px;
+      }
+
+      footer {
+        text-align: center;
+        padding: 25px;
+        background: #111827;
+        color: #94a3b8;
+        border-top: 1px solid #334155;
+      }
+
+      @media (max-width: 600px) {
+        header {
+          flex-direction: column;
+          gap: 15px;
+        }
+
+        nav a {
+          margin: 5px;
+          display: inline-block;
+        }
+
+        .hero h1 {
+          font-size: 34px;
+        }
+
+        .container {
+          width: 90%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ZAGLAVLJE -->
+    <header>
+      <h2>Ivano.</h2>
+
+      <nav>
+        <a href="#pocetna">Početna</a>
+        <a href="#zadace">Zadaće</a>
+        <a href="#sadrzaj">Sadržaj</a>
+        <a href="#multimedija">Multimedija</a>
+      </nav>
+    </header>
+
+    <!-- NASLOVNA -->
+    <div class="hero" id="pocetna">
+      <h1>Dobrodošli na moju <span>web stranicu!</span></h1>
+      <p>Moja osobna stranica izrađena pomoću HTML-a i CSS-a.</p>
+    </div>
+
+    <main class="container">
+      <!-- ZADACE -->
+      <section id="zadace">
+        <h2 class="section-title">Moje zadaće</h2>
+
+        <div class="cards">
+          <div class="card">
+            <h3>1. Zadaća</h3>
+            <p>Prva HTML zadaća.</p>
+            <a href="#">Otvori</a>
+          </div>
+
+          <div class="card">
+            <h3>Kartica</h3>
+            <p>Zadatak iz CSS position.</p>
+            <a href="./ispitnacssposition/1_zadatak.html">Otvori zadatak</a>
+          </div>
+
+          <div class="card">
+            <h3>Nemoguće</h3>
+            <p>Drugi zadatak iz CSS position.</p>
+            <a href="./ispitnacssposition/2_zadatak.html">Otvori zadatak</a>
+          </div>
+
+          <div class="card">
+            <h3>Zastava</h3>
+            <p>Treći zadatak iz CSS position.</p>
+            <a href="./ispitnacssposition/3_zadatak.html">Otvori zadatak</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- HTML SADRZAJ -->
+      <section id="sadrzaj">
+        <h2 class="section-title">HTML sadržaj</h2>
+
+        <div class="content-box">
+          <h2>Naslovi u HTML-u</h2>
+          <h1>Naslov 1</h1>
+          <h2>Naslov 2</h2>
+          <h3>Naslov 3</h3>
+          <h4>Naslov 4</h4>
+          <h5>Naslov 5</h5>
+          <h6>Naslov 6</h6>
+        </div>
+
+        <div class="content-box">
+          <h2>Paragrafi i tekst</h2>
+
+          <p>
+            Lorem ipsum dolor sit <strong>amet</strong>, consectetur adipisicing
+            elit. Sit odio provident soluta, ducimus similique dolore laudantium
+            id nesciunt labore vitae unde sed officia asperiores suscipit
+            aliquam <em>quasi</em>, voluptas accusantium quidem.
+          </p>
+
+          <hr />
+
+          <p>Danas je <mark>sunčan</mark> dan.</p>
+
+          <pre>Moj tekst u ovom formatu</pre>
+        </div>
+
+        <div class="content-box">
+          <h2>Matematički izrazi i kod</h2>
+
+          <h3>Pitagorin poučak</h3>
+
+          <p>
+            <var>a</var><sup>2</sup> + <var>b</var><sup>2</sup> = <var>c</var
+            ><sup>2</sup>
+          </p>
+
+          <h3>Prikaz koda</h3>
+          <p>Za definiranje varijable u C-u koristimo:</p>
+          <code>int a = 3;</code>
+
+          <h3>Kemijska formula</h3>
+          <p>H<sub>2</sub>O</p>
+        </div>
+
+        <div class="content-box">
+          <h2>HTML liste</h2>
+
+          <h3>Uređena lista</h3>
+          <ol reversed type="a" start="4">
+            <li>Engleski</li>
+            <li>Matematika</li>
+            <li>Web dizajn</li>
+          </ol>
+
+          <h3>Neuređena lista</h3>
+          <ul>
+            <li>Stavka 1</li>
+            <li>Stavka 2</li>
+            <li>Stavka 3</li>
+          </ul>
+
+          <h3>Definicijska lista</h3>
+          <dl>
+            <dt><strong>Struja</strong></dt>
+            <dd>Usmjereno gibanje elektrona kroz vodič.</dd>
+
+            <dt><strong>Napon</strong></dt>
+            <dd>Razlika električnih potencijala između dviju točaka.</dd>
+          </dl>
+        </div>
+
+        <div class="content-box">
+          <h2>Ugniježđene liste</h2>
+
+          <ul>
+            <li>A</li>
+            <li>
+              B
+              <ol>
+                <li>B1</li>
+                <li>
+                  B2
+                  <ul>
+                    <li>
+                      B2a
+                      <ul>
+                        <li>B2aa</li>
+                        <li>B2ab</li>
+                      </ul>
+                    </li>
+                    <li>B2b</li>
+                    <li>B2c</li>
+                  </ul>
+                </li>
+                <li>
+                  B3
+                  <ul>
+                    <li>B31</li>
+                    <li>B32</li>
+                  </ul>
+                </li>
+              </ol>
+            </li>
+          </ul>
+        </div>
+
+        <div class="content-box">
+          <h2>Citat</h2>
+
+          <blockquote>
+            <p>
+              Upornost i volja osnovni su elementi ljudskog napretka i uspjeha.
+            </p>
+          </blockquote>
+
+          <cite>Neimenovani autor</cite>
+        </div>
+      </section>
+
+      <!-- SLIKE I MULTIMEDIJA -->
+      <section id="multimedija">
+        <h2 class="section-title">Slike i multimedija</h2>
+
+        <div class="media">
+          <div class="content-box">
+            <h3>Sportski automobil</h3>
+
+            <img
+              src="https://automobile.hr/_next/image?url=%2Fpopular-categories-images%2Fsportski-i-performanse.jpeg&w=1920&q=75"
+              alt="Slika sportskog automobila"
+            />
+          </div>
+
+          <div class="content-box">
+            <h3>Slika iz lokalnog repozitorija</h3>
+
+            <img
+              src="./slike/auto.jpg"
+              alt="Slika automobila iz lokalne mape"
+            />
+          </div>
+        </div>
+
+        <div class="content-box">
+          <h3>YouTube video</h3>
+
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/pR8sU0Vua8k"
+            title="YouTube video player"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+
+        <div class="content-box">
+          <h3>Google Maps</h3>
+
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1542.3047545198756!2d18.034791074093153!3d45.1495910185306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475db74c9d4c65ab%3A0xf1e085860e8d02b!2sBOSO%2B!5e1!3m2!1shr!2shr!4v1790246354310!5m2!1shr!2shr"
+            width="100%"
+            height="400"
+            loading="lazy"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <!-- PODNOZJE -->
+    <footer>
+      <p>© 2026 Ivano | Moja web stranica</p>
+      <p>Izrađeno pomoću HTML-a i CSS-a</p>
+    </footer>
+  </body>
+</html>
